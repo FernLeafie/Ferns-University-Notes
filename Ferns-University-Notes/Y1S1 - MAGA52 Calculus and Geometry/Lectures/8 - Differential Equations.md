@@ -162,6 +162,20 @@ A+B=0 \\
 \int \dfrac{1}{y^{2}-y} \, dy =\int \left( -\dfrac{1}{y}+\dfrac{1}{y-1} \right) \, dy =-\ln|y|+\ln |y-1| \\
  \\
 -\ln|y|+\ln|y-1|=\ln|x|+C \iff \ln|y-1|-\ln|y|=\ln|x|+C \\
-\ln \dfrac{|y-1|}{|y|}=\ln |x|+C
+\ln \dfrac{|y-1|}{|y|}=\ln |x|+C \iff e^{ \ln |y-1|/|y| }=e^{ \ln|x|+C } \\
+e^{ \ln |y-1|/|y| }=e^{ \ln|x| } e^{ C } \iff \dfrac{|y-1|}{|y|}=|x|C \\
+\dfrac{\pm(y-1)}{\pm y}=\pm x C \iff[\text{We throw all negative signs into }C] \\
+\dfrac{y-1}{y}=Cx \iff y-1=Cxy \\
+-1=Cxy-y \iff -1=(Cx-1)y \\
+-\dfrac{1}{Cx-1}=y \iff y=-\dfrac{1}{Cx-1}
 \end{align}
 $$
+General solution: ${}y=-\dfrac{1}{Cx-1}{}$
+$$
+\begin{align}
+y(1)=\dfrac{1}{3} \iff-\dfrac{1}{C-1}=\dfrac{1}{3} \\
+-1=\dfrac{1}{3}(C-1)\iff-3=C-1 \\
+-2=C
+\end{align}
+$$
+Particular solution: ${}y=\dfrac{-1}{-2x-1}=\dfrac{-1}{-(2x+1)}=\dfrac{1}{2x+1}{}$
