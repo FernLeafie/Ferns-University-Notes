@@ -1,6 +1,6 @@
 {
-  "vimrcFileName": ".obsidian.vimrc",
-  "displayChord": false,
+  "vimrcFileName": "Resources/vim/.vimrc",
+  "displayChord": true,
   "displayVimMode": false,
   "fixedNormalModeLayout": false,
   "capturedKeyboardMap": {},

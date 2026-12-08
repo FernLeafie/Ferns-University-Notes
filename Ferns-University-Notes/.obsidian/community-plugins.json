@@ -8,5 +8,7 @@
   "obsidian-latex-suite",
   "harper",
   "excalidraw-extras",
-  "shiki-highlighter"
+  "shiki-highlighter",
+  "vim-mode-status",
+  "obsidian-vimrc-support"
 ]
