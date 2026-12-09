@@ -493,7 +493,7 @@ export default [
   },
 
   // Chemistry
-  { trigger: "pu", replacement: "\\pu{ $0 }", options: "mA" },
+  { trigger: "pu", replacement: "\\pu{ $0}", options: "mA" },
   { trigger: "cee", replacement: "\\ce{ $0 }", options: "mA" },
   { trigger: "he4", replacement: "{}^{4}_{2}He ", options: "mA" },
   { trigger: "he3", replacement: "{}^{3}_{2}He ", options: "mA" },
