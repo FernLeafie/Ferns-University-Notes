@@ -114,7 +114,7 @@ export default [
     replacement: "\\underline{[[0]]}",
     options: "rmA",
   },
-  { trigger: "([a-zA-Z])vec", replacement: "\\vec{[[0]]}", options: "rmA" },
+  { trigger: "([0a-zA-Z])vec", replacement: "\\vec{[[0]]}", options: "rmA" },
   // \\overrightarrow might look better than \\vec
   // {trigger: "([a-zA-Z])vec", replacement: "\\overrightarrow{[[0]]}", options: "rmA"},
   { trigger: "([a-zA-Z]),\\.", replacement: "\\mathbf{[[0]]}", options: "rmA" },
@@ -137,8 +137,8 @@ export default [
   { trigger: "cdot", replacement: "\\cdot", options: "mA" },
   { trigger: "tilde", replacement: "\\tilde{$0}$1", options: "mA" },
   { trigger: "und", replacement: "\\underline{$0}$1", options: "mA" },
-  { trigger: "vec", replacement: "\\vec{$0}$1", options: "mA" },
-  // {trigger: "vec", replacement: "\\overrightarrow{$0}$1", options: "mA"},
+  // { trigger: "vec", replacement: "\\vec{$0}$1", options: "mA" },
+  {trigger: "vec", replacement: "\\overrightarrow{$0}$1", options: "mA"},
   {
     trigger: "pmod",
     replacement: "\\pmod{${0:n}}$1",
