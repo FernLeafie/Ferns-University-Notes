@@ -67,3 +67,26 @@ C is one of the fastest languages, mostly because it's so close to how a machine
 
 Breaking against these rules can do nothing, or result in memory leaks, security vulnerabilities, or unexpected or undefined behaviour. [Wikipedia: Undefined Behaviour](https://en.wikipedia.org/wiki/Undefined_behavior)
 Or you could just use Rust instead.
+
+Why do we need dynamic memory?
+- When we need precise control over memory, to suite our needs.
+When do we need dynamic memory?
+- Whenever we don't know how much memory we have to store, or when we wanna store a highly variable amount of memory. It's really unnecessary to make a million integer long, if you only sometimes need to store a million integers, because that's a waste of memory.
+Do all languages have functions for dynamic memory?
+- Yes (with exceptions like brainfuck). Either explicitly like C or C like languages like rust. Or hidden behind the scenes, and garbage collected, like Go, Java, or C#.
+  Either way, it's almost always used, whether you know about it or not
+
+```c
+char x[] = "woot?", *p1, *p2;
+p1 = x;                                // p1 now points to "woot?"
+p2 = (char *)malloc(4 * sizeof(char)); // p2 is 3 chars long
+p2[0] = p1[1];                         // p2 is "o  "
+*(p2 + 1) = p1[2] - 4;                 // p2 is "ok "
+p1 = p2;                               // p1 points to p2
+p1 = p1 + 2;                           // p1 points to p2[2]
+*p1 = '!';                             // p2 = "ok!"
+printf("%s\n", p2);                    // ok!
+// This might fail since it doesnt null the memory when created
+// and p[3] needs to be a \0, which isnt guaranteed
+```
+Here the `{c} (char *)` typecasting of the pointer, is just for the sake of the compiler and type checker. So it knows what type we intend to use the allocated memory for.
