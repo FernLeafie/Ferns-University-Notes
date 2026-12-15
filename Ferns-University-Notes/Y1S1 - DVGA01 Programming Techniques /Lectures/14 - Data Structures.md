@@ -17,27 +17,27 @@ int main(int argc, char *argv[]) {
 ## Data Structures
 In data structures each element often contains a value, and then a pointer to the next element in the list, or a null pointer if it's at the end of a chain. In tree data structures, the elements instead contain multiple pointers to the child elements.
 - Linked list
-  ![[14 - Data Structures 2026-12-15 10.55.14.excalidraw]]
+  ![[14 - Data Structures 2026-12-15 10.55.14.excalidraw | centre]]
   Has a concept on order, where one element follows another
 - Stack
-  ![[14 - Data Structures 2026-12-15 10.57.22.excalidraw]]
+  ![[14 - Data Structures 2026-12-15 10.57.22.excalidraw | centre]]
   We can only add and remove things from the top of the stack, like a stack of plates.
   This is called a last in first out data structure
 - Queue
-  ![[14 - Data Structures 2026-12-15 10.58.48.excalidraw]]
+  ![[14 - Data Structures 2026-12-15 10.58.48.excalidraw | centre]]
   Elements are added in one end, and removed in the other, this is a first in first out data structure.
 - Tree
-  ![[14 - Data Structures 2026-12-15 11.00.51.excalidraw]]
+  ![[14 - Data Structures 2026-12-15 11.00.51.excalidraw | centre]]
 
 
 ### Linked List
-![[14 - Data Structures 2026-12-15 11.18.23.excalidraw]]
+![[14 - Data Structures 2026-12-15 11.18.23.excalidraw | centre]]
 Our list logically has an entry point, in this case called head.
 We need a couple of functions to manipulate our list, `{c} create(5)` can create a list, by allocating space for a node, and pointing a pointer to it, filling the nodes value with 5.
-![[14 - Data Structures 2026-12-15 11.24.39.excalidraw]]
+![[14 - Data Structures 2026-12-15 11.24.39.excalidraw | centre]]
 It's easier to add elements to the front of the list, as we won't have to go through all the pointers to find the last node.
 When adding a node we allocate a new one, point it at our next node, then repoint the head to point at that node. It's important we point the node to the previous node before we point head to the new node, otherwise we lose the information about the location of the next node. So `{c} add(3)` would prepend to the list.
-![[14 - Data Structures 2026-12-15 11.27.39.excalidraw]]
+![[14 - Data Structures 2026-12-15 11.27.39.excalidraw | centre]]
 Removing a node can either come in the form of giving the nodes play pretend indexes, or finding nodes by their value.
 We then get a temporary variable pointer to the element we wanna clear, point the previous elements pointer at the next pointer. Then free the temporary pointer to the element to clear. For example, `{c} remove(5)`
 ![[14 - Data Structures 2026-12-15 11.31.38.excalidraw]]
